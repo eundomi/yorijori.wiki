@@ -1,4 +1,4 @@
-<h1><a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/home">:house: HOME</a></h1>
+<h1><a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C">:house: HOME</a></h1>
 
 <h1>:couple: 팀</h1>
 <ul>
