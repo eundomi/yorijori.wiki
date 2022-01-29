@@ -37,6 +37,6 @@
 <a href="https://www.notion.so/elice/9-c048d8eedfe54cc680a4f28794d9bce3">Notion</a>
 </li>
 <li>
-<a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/%EC%8A%A4%ED%81%AC%EB%9F%BC">스크럼 양식</a>
+<a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/%EC%8A%A4%ED%81%AC%EB%9F%BC%EC%96%91%EC%8B%9D">스크럼 양식</a>
 </li>
 </ul>
