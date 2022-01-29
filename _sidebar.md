@@ -25,7 +25,7 @@
 <ul>
 
 <li>
-<a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/220129-%EC%8A%A4%ED%81%AC%EB%9F%BC">스크럼 양식</a>
+<a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/220129-%EC%8A%A4%ED%81%AC%EB%9F%BC">220129 스크럼</a>
 </li>
 </ul>
 </details>
