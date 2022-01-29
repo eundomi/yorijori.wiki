@@ -23,8 +23,9 @@
 스크럼
 </summary>
 <ul>
+
 <li>
-<a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/%EC%8A%A4%ED%81%AC%EB%9F%BC">220129 스크럼</a>
+<a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/%EC%8A%A4%ED%81%AC%EB%9F%BC">스크럼 양식</a>
 </li>
 </ul>
 </details>
@@ -34,5 +35,8 @@
 <ul>
 <li>
 <a href="https://www.notion.so/elice/9-c048d8eedfe54cc680a4f28794d9bce3">Notion</a>
+</li>
+<li>
+<a href="https://kdt-gitlab.elice.io/sw_track/class_01/project_2/team9/project-template/-/wikis/%EC%8A%A4%ED%81%AC%EB%9F%BC">스크럼 양식</a>
 </li>
 </ul>
